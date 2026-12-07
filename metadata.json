@@ -1,0 +1,6 @@
+{
+  "name": "CodesV2",
+  "description": "Local real-time code capture, floating multi-browser manager, and native auto-fill utility",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

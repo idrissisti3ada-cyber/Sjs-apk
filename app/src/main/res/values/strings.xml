@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CodesV2</string>
+    <string name="accessibility_service_description">CodesV2 scans WhatsApp and Instagram windows locally for redeem codes, runs instant on-demand Screen OCR, and natively fills &amp; confirms redeem pages in browsers without storing any copied-code history. Stays connected persistently in the background.</string>
+    <string name="notification_listener_label">CodesV2 Code Capture</string>
+    <string name="monitor_channel_name">CodesV2 Monitor</string>
+    <string name="monitor_channel_desc">Keeps CodesV2 floating orb and real-time local capture active</string>
+    <string name="browser_channel_name">CodesV2 Floating Browsers</string>
+    <string name="browser_channel_desc">Keeps multi-window floating browsers active</string>
+</resources>
